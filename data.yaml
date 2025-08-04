@@ -1,0 +1,12 @@
+names:
+  - apple
+  - orange
+  - pear
+  - watermelon
+  - durian
+nc: 5
+path: C:/Users/Owner/Desktop/SEP769 -DL-dataset/yolo_dataset
+train: train/images
+val: val/images
+test: test/images
+
